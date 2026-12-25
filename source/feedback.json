@@ -1,0 +1,14 @@
+{
+  "continue": {
+    "icon": "arrow-forward"
+  },
+  "correctTitle": {
+    "icon": "checkmark-circle"
+  },
+  "wrongTitle": {
+    "icon": "close-circle"
+  },
+  "correctSentences": [],
+  "wrongSentences": [],
+  "showCorrectAnswerText": false
+}

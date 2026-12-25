@@ -1,0 +1,73 @@
+section,deck,pack,level,keywords,terms,kind,main_card_id
+Level 1: First words,Fruit and vegetables,"Words: fruit and vegetable",1,fruit|vegetable,fruit|vegetable,teach,2
+Level 1: First words,Fruit and vegetables,"Words: apple and banana",1,apple|banana,apple|banana,teach,10
+Level 1: First words,Fruit and vegetables,"Words: orange and grapes",1,orange|grapes,orange|grapes,teach,19
+Level 1: First words,Fruit and vegetables,"Words: lemon and strawberry",1,lemon|strawberry,lemon|strawberry,teach,28
+Level 1: First words,Fruit and vegetables,"Words: tomato and potato",1,tomato|potato,tomato|potato,teach,37
+Level 1: First words,Fruit and vegetables,"Words: carrot and onion",1,carrot|onion,carrot|onion,teach,47
+Level 1: First words,Food and drink,"Words: food and drink",1,food|drink,food|drink,teach,57
+Level 1: First words,Food and drink,"Words: bread and milk",1,bread|milk,bread|milk,teach,66
+Level 1: First words,Food and drink,"Words: water and egg",1,water|egg,water|egg,teach,75
+Level 1: First words,Food and drink,"Words: cheese and rice",1,cheese|rice,cheese|rice,teach,85
+Level 1: First words,Food and drink,"Words: coffee and tea",1,coffee|tea,coffee|tea,teach,95
+Level 1: First words,Food and drink,"Words: pizza and cake",1,pizza|cake,pizza|cake,teach,105
+Level 1: First words,Animals,"Words: animal and clothes",1,animal|clothes,animal|clothes,teach,114
+Level 1: First words,Animals,"Words: cat and dog",1,cat|dog,cat|dog,teach,123
+Level 1: First words,Animals,"Words: bird and fish",1,bird|fish,bird|fish,teach,132
+Level 1: First words,Animals,"Words: horse and cow",1,horse|cow,horse|cow,teach,141
+Level 1: First words,Animals,"Words: sheep and chicken",1,sheep|chicken,sheep|chicken,teach,150
+Level 1: First words,Animals,"Words: duck and rabbit",1,duck|rabbit,duck|rabbit,teach,159
+Level 1: First words,Body,"Words: head and eye",1,head|eye,head|eye,teach,168
+Level 1: First words,Body,"Words: ear and nose",1,ear|nose,ear|nose,teach,177
+Level 1: First words,Body,"Words: mouth and hand",1,mouth|hand,mouth|hand,teach,186
+Level 1: First words,Body,"Words: foot and arm",1,foot|arm,foot|arm,teach,195
+Level 1: First words,Body,"Words: leg and hair",1,leg|hair,leg|hair,teach,204
+Level 1: First words,Greetings,"Words: hello and goodbye",1,hello|goodbye,hello|goodbye,teach,213
+Level 2: People and basics,Family and people,"Words: man and woman",1,man|woman,man|woman,teach,222
+Level 2: People and basics,Family and people,"Words: boy and girl",1,boy|girl,boy|girl,teach,231
+Level 2: People and basics,Family and people,"Words: baby and mother",1,baby|mother,baby|mother,teach,240
+Level 2: People and basics,Family and people,"Words: father and family",1,father|family,father|family,teach,249
+Level 2: People and basics,Numbers 1 to 10,"Words: one and two",1,one|two,one|two,teach,258
+Level 2: People and basics,Numbers 1 to 10,"Words: three and four",1,three|four,three|four,teach,266
+Level 2: People and basics,Numbers 1 to 10,"Words: five and six",1,five|six,five|six,teach,276
+Level 2: People and basics,Numbers 1 to 10,"Words: seven and eight",1,seven|eight,seven|eight,teach,286
+Level 2: People and basics,Numbers 1 to 10,"Words: nine and ten",1,nine|ten,nine|ten,teach,296
+Level 2: People and basics,Colors,"Words: red and blue",1,red|blue,red|blue,teach,306
+Level 2: People and basics,Colors,"Words: green and yellow",1,green|yellow,green|yellow,teach,314
+Level 2: People and basics,Colors,"Words: orange and black",1,orange|black,orange|black,teach,323
+Level 2: People and basics,Colors,"Words: white and pink",1,white|pink,white|pink,teach,332
+Level 2: People and basics,Colors,"Words: purple and brown",1,purple|brown,purple|brown,teach,341
+Level 2: People and basics,Shapes,"Words: circle and square",1,circle|square,circle|square,teach,350
+Level 2: People and basics,Shapes,"Words: triangle and rectangle",1,triangle|rectangle,triangle|rectangle,teach,358
+Level 2: People and basics,Shapes,"Words: star and heart",1,star|heart,star|heart,teach,367
+Level 3: Daily life,Home,"Words: house and door",1,house|door,house|door,teach,376
+Level 3: Daily life,Home,"Words: window and bed",1,window|bed,window|bed,teach,385
+Level 3: Daily life,Home,"Words: chair and table",1,chair|table,chair|table,teach,394
+Level 3: Daily life,Home,"Words: sofa and lamp",1,sofa|lamp,sofa|lamp,teach,403
+Level 3: Daily life,Home,"Words: key and clock",1,key|clock,key|clock,teach,412
+Level 3: Daily life,Clothes,"Words: shirt and pants",1,shirt|pants,shirt|pants,teach,421
+Level 3: Daily life,Clothes,"Words: dress and shoes",1,dress|shoes,dress|shoes,teach,431
+Level 3: Daily life,Clothes,"Words: hat and coat",1,hat|coat,hat|coat,teach,441
+Level 3: Daily life,Clothes,"Words: socks and scarf",1,socks|scarf,socks|scarf,teach,451
+Level 3: Daily life,Transport,"Words: car and bus",1,car|bus,car|bus,teach,460
+Level 3: Daily life,Transport,"Words: bicycle and train",1,bicycle|train,bicycle|train,teach,469
+Level 3: Daily life,Transport,"Words: plane and boat",1,plane|boat,plane|boat,teach,478
+Level 3: Daily life,Transport,"Words: truck and motorcycle",1,truck|motorcycle,truck|motorcycle,teach,487
+Level 3: Daily life,Places in town,"Words: school and hospital",1,school|hospital,school|hospital,teach,496
+Level 3: Daily life,Places in town,"Words: store and bank",1,store|bank,store|bank,teach,505
+Level 3: Daily life,Places in town,"Words: park and restaurant",1,park|restaurant,park|restaurant,teach,514
+Level 3: Daily life,Places in town,"Words: airport and hotel",1,airport|hotel,airport|hotel,teach,523
+Level 3: Daily life,Weather and nature,"Words: sun and rain",1,sun|rain,sun|rain,teach,532
+Level 3: Daily life,Weather and nature,"Words: snow and wind",1,snow|wind,snow|wind,teach,541
+Level 3: Daily life,Weather and nature,"Words: cloud and tree",1,cloud|tree,cloud|tree,teach,550
+Level 3: Daily life,Weather and nature,"Words: flower and moon",1,flower|moon,flower|moon,teach,559
+Level 3: Daily life,Everyday objects,"Words: phone and book",1,phone|book,phone|book,teach,568
+Level 3: Daily life,Everyday objects,"Words: pen and cup",1,pen|cup,pen|cup,teach,577
+Level 3: Daily life,Everyday objects,"Words: bottle and spoon",1,bottle|spoon,bottle|spoon,teach,586
+Level 3: Daily life,Everyday objects,"Words: bag and umbrella",1,bag|umbrella,bag|umbrella,teach,595
+Level 3: Daily life,Everyday objects,"Words: computer and money",1,computer|money,computer|money,teach,604
+Level 3: Daily life,Actions,"Words: eat and sleep",1,eat|sleep,eat|sleep,teach,613
+Level 3: Daily life,Actions,"Words: sit and stand",1,sit|stand,sit|stand,teach,622
+Level 3: Daily life,Actions,"Words: walk and run",1,walk|run,walk|run,teach,631
+Level 3: Daily life,Actions,"Words: read and write",1,read|write,read|write,teach,640
+Level 3: Daily life,Actions,"Words: wash and cook",1,wash|cook,wash|cook,teach,649

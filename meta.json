@@ -1,0 +1,27 @@
+{
+  "id": "4e2af46123c3",
+  "title": "First English Words",
+  "titleTranslations": {
+    "fa": "اولین واژه‌های انگلیسی"
+  },
+  "description": "Learn your first English words from pictures and sound. You do not need to read: just listen, look and tap.",
+  "image": "cover.png",
+  "file": "first-english-words.yaaddi",
+  "yaaddiFile": "first-english-words.yaaddi",
+  "version": "0.2.0",
+  "minAppVersion": "1.3.0",
+  "language": "en",
+  "tags": [
+    "english",
+    "beginner",
+    "vocabulary",
+    "pictures"
+  ],
+  "changelog": [
+    {
+      "version": "0.2.0",
+      "date": "2026-12-22",
+      "notes": "First release: 143 words in 72 decks: pictures, recorded words, matching, sorting and counting cards."
+    }
+  ]
+}

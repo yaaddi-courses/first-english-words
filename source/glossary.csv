@@ -1,0 +1,144 @@
+term,definition,link,introduced_by_card_id
+fruit,"Sweet part of plant: apples, bananas, grapes.",,1
+vegetable,"Plant eaten as food: potatoes, carrots, onions.",,5
+apple,"Round fruit with red, green or yellow skin.",,9
+banana,Long yellow fruit. You peel it.,,13
+orange,Round orange fruit with thick peel.,,18
+grapes,Small round fruits. They grow in bunches.,,22
+lemon,Yellow fruit with very sour taste.,,27
+strawberry,Small red fruit with tiny seeds on its skin.,,31
+tomato,"Round red fruit, used in salads.",,36
+potato,Brown vegetable. It grows under soil.,,40
+carrot,Orange vegetable. It grows under soil.,,46
+onion,Round vegetable with layers and strong smell.,,50
+food,Things people eat.,,56
+drink,"Liquid people swallow: water, milk, tea.",,60
+bread,"Food made from flour, baked in hot oven.",,65
+milk,White drink from cows.,,69
+water,Clear drink with no color or taste.,,74
+egg,Oval food from chickens.,,78
+cheese,"Food made from milk, often yellow.",,84
+rice,Small white grains. People cook and eat them.,,88
+coffee,Hot dark drink made from roasted beans.,,94
+tea,Hot drink made from dried leaves.,,98
+pizza,Round flat bread baked with tomato and cheese.,,104
+cake,"Sweet food baked from flour, sugar and eggs.",,108
+animal,"Living creature: cats, horses, birds.",,113
+clothes,Things people wear.,,117
+cat,Small furry pet. It says meow.,,122
+dog,Friendly pet. It barks.,,126
+bird,Animal with wings and feathers. It can fly.,,131
+fish,Animal living and swimming in water.,,135
+horse,Big strong animal. People ride it.,,140
+cow,Farm animal. It gives us milk.,,144
+sheep,Farm animal with thick wool.,,149
+chicken,Farm bird. It lays eggs.,,153
+duck,Bird. It swims and says quack.,,158
+rabbit,Small animal with long ears. It hops.,,162
+head,"Top part of your body, with face and hair.",,167
+eye,Part of your face. You see with it.,,171
+ear,Part of your head. You hear with it.,,176
+nose,Part of your face. You smell with it.,,180
+mouth,Part of your face. You eat and speak with it.,,185
+hand,"Part at end of your arm, with five fingers.",,189
+foot,Part at end of your leg. You stand on it.,,194
+arm,Part of your body between shoulder and hand.,,198
+leg,Part of your body. You walk with it.,,203
+hair,Soft threads growing on your head.,,207
+hello,Word for greeting somebody.,,212
+goodbye,Word for leaving somebody.,,216
+man,Adult male person.,,221
+woman,Adult female person.,,225
+boy,Male child.,,230
+girl,Female child.,,234
+baby,Very young child.,,239
+mother,Woman with child.,,243
+father,Man with child.,,248
+family,"Parents, children and relatives together.",,252
+one,A number.,,257
+two,A number.,,261
+three,A number.,,265
+four,A number.,,269
+five,A number.,,275
+six,A number.,,279
+seven,A number.,,285
+eight,A number.,,289
+nine,A number.,,295
+ten,A number.,,299
+red,Color of ripe tomato.,,305
+blue,Color of clear sky.,,309
+green,Color of fresh grass.,,313
+yellow,Color of banana.,,317
+black,Color of night sky.,,326
+white,Color of snow.,,331
+pink,Light red color.,,335
+purple,Color you get by mixing red and blue.,,340
+brown,Color of chocolate and wood.,,344
+circle,Perfectly round shape.,,349
+square,Shape with four equal sides.,,353
+triangle,Shape with three sides.,,357
+rectangle,"Shape with four sides, two long and two short.",,361
+star,Shape with five points.,,366
+heart,Shape meaning love.,,370
+house,Building where people live.,,375
+door,Open it to go into room or house.,,379
+window,"Opening in wall with glass, to let in light.",,384
+bed,Furniture you sleep on.,,388
+chair,Seat for one person.,,393
+table,"Furniture with flat top, for eating or working.",,397
+sofa,Soft seat for two or three people.,,402
+lamp,Light you switch on.,,406
+key,Small metal tool. It opens locks.,,411
+clock,It shows you time.,,415
+shirt,"Clothing for upper body, with sleeves.",,420
+pants,Clothing for both legs.,,424
+dress,Clothing with top and skirt in one.,,430
+shoes,You wear them on your feet outside.,,434
+hat,You wear it on your head.,,440
+coat,Warm clothing for outside.,,444
+socks,You wear them on your feet inside shoes.,,450
+scarf,Long cloth you wear around your neck.,,454
+car,Vehicle with four wheels for few people.,,459
+bus,Big vehicle for many people.,,463
+bicycle,Vehicle with two wheels. You pedal it.,,468
+train,Long vehicle. It runs on rails.,,472
+plane,Vehicle. It flies in sky.,,477
+boat,Vehicle. It moves on water.,,481
+truck,Big vehicle for heavy things.,,486
+motorcycle,Vehicle with two wheels and engine.,,490
+school,Place where children learn.,,495
+hospital,Place where sick people get help from doctors.,,499
+store,Place where you buy things.,,504
+bank,Place where people keep money.,,508
+park,Green place in town with grass and trees.,,513
+restaurant,Place where you buy meal and eat it.,,517
+airport,Place where planes take off and land.,,522
+hotel,Place where you pay to sleep when you travel.,,526
+sun,Bright star. It gives us light and heat in daytime.,,531
+rain,Water falling from clouds.,,535
+snow,Soft white ice falling in cold weather.,,540
+wind,Air moving fast.,,544
+cloud,White or gray shape in sky.,,549
+tree,Tall plant with trunk and leaves.,,553
+flower,Colorful part of plant.,,558
+moon,Bright round shape in sky at night.,,562
+phone,You call people with it.,,567
+book,"Pages with words and pictures, for reading.",,571
+pen,You write with it.,,576
+cup,Small container for hot drink.,,580
+bottle,"Container for water, with narrow top.",,585
+spoon,You eat soup with it.,,589
+bag,You carry things in it.,,594
+umbrella,Hold it over your head when it rains.,,598
+computer,"Machine for work, games and internet.",,603
+money,Coins and notes for buying things.,,607
+eat,Put food in mouth and swallow it.,,612
+sleep,Rest with eyes closed.,,616
+sit,Rest your body on seat.,,621
+stand,Be upright on your feet.,,625
+walk,"Move on foot, step by step.",,630
+run,"Move on foot, very fast.",,634
+read,Look at words and understand them.,,639
+write,Make words with pen.,,643
+wash,Clean with water.,,648
+cook,Make food hot and ready to eat.,,652
