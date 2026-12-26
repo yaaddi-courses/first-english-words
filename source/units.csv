@@ -1,73 +1,73 @@
-id,title,description,min_level,section,image,section_image
-1,Words: fruit and vegetable,"fruit, vegetable",1,Level 1: First words,unit1.png,
-2,Words: apple and banana,"apple, banana",1,Level 1: First words,unit2.png,
-3,Words: orange and grapes,"orange, grapes",1,Level 1: First words,unit3.png,
-4,Words: lemon and strawberry,"lemon, strawberry",1,Level 1: First words,unit4.png,
-5,Words: tomato and potato,"tomato, potato",1,Level 1: First words,unit5.png,
-6,Words: carrot and onion,"carrot, onion",1,Level 1: First words,unit6.png,
-7,Words: food and drink,"food, drink",1,Level 1: First words,unit7.png,
-8,Words: bread and milk,"bread, milk",1,Level 1: First words,unit8.png,
-9,Words: water and egg,"water, egg",1,Level 1: First words,unit9.png,
-10,Words: cheese and rice,"cheese, rice",1,Level 1: First words,unit10.png,
-11,Words: coffee and tea,"coffee, tea",1,Level 1: First words,unit11.png,
-12,Words: pizza and cake,"pizza, cake",1,Level 1: First words,unit12.png,
-13,Words: animal and clothes,"animal, clothes",1,Level 1: First words,unit13.png,
-14,Words: cat and dog,"cat, dog",1,Level 1: First words,unit14.png,
-15,Words: bird and fish,"bird, fish",1,Level 1: First words,unit15.png,
-16,Words: horse and cow,"horse, cow",1,Level 1: First words,unit16.png,
-17,Words: sheep and chicken,"sheep, chicken",1,Level 1: First words,unit17.png,
-18,Words: duck and rabbit,"duck, rabbit",1,Level 1: First words,unit18.png,
-19,Words: head and eye,"head, eye",1,Level 1: First words,unit19.png,
-20,Words: ear and nose,"ear, nose",1,Level 1: First words,unit20.png,
-21,Words: mouth and hand,"mouth, hand",1,Level 1: First words,unit21.png,
-22,Words: foot and arm,"foot, arm",1,Level 1: First words,unit22.png,
-23,Words: leg and hair,"leg, hair",1,Level 1: First words,unit23.png,
-24,Words: hello and goodbye,"hello, goodbye",1,Level 1: First words,unit24.png,
-25,Words: man and woman,"man, woman",1,Level 2: People and basics,unit25.png,
-26,Words: boy and girl,"boy, girl",1,Level 2: People and basics,unit26.png,
-27,Words: baby and mother,"baby, mother",1,Level 2: People and basics,unit27.png,
-28,Words: father and family,"father, family",1,Level 2: People and basics,unit28.png,
-29,Words: one and two,"one, two",1,Level 2: People and basics,unit29.png,
-30,Words: three and four,"three, four",1,Level 2: People and basics,unit30.png,
-31,Words: five and six,"five, six",1,Level 2: People and basics,unit31.png,
-32,Words: seven and eight,"seven, eight",1,Level 2: People and basics,unit32.png,
-33,Words: nine and ten,"nine, ten",1,Level 2: People and basics,unit33.png,
-34,Words: red and blue,"red, blue",1,Level 2: People and basics,unit34.png,
-35,Words: green and yellow,"green, yellow",1,Level 2: People and basics,unit35.png,
-36,Words: orange and black,"orange, black",1,Level 2: People and basics,unit36.png,
-37,Words: white and pink,"white, pink",1,Level 2: People and basics,unit37.png,
-38,Words: purple and brown,"purple, brown",1,Level 2: People and basics,unit38.png,
-39,Words: circle and square,"circle, square",1,Level 2: People and basics,unit39.png,
-40,Words: triangle and rectangle,"triangle, rectangle",1,Level 2: People and basics,unit40.png,
-41,Words: star and heart,"star, heart",1,Level 2: People and basics,unit41.png,
-42,Words: house and door,"house, door",1,Level 3: Daily life,unit42.png,
-43,Words: window and bed,"window, bed",1,Level 3: Daily life,unit43.png,
-44,Words: chair and table,"chair, table",1,Level 3: Daily life,unit44.png,
-45,Words: sofa and lamp,"sofa, lamp",1,Level 3: Daily life,unit45.png,
-46,Words: key and clock,"key, clock",1,Level 3: Daily life,unit46.png,
-47,Words: shirt and pants,"shirt, pants",1,Level 3: Daily life,unit47.png,
-48,Words: dress and shoes,"dress, shoes",1,Level 3: Daily life,unit48.png,
-49,Words: hat and coat,"hat, coat",1,Level 3: Daily life,unit49.png,
-50,Words: socks and scarf,"socks, scarf",1,Level 3: Daily life,unit50.png,
-51,Words: car and bus,"car, bus",1,Level 3: Daily life,unit51.png,
-52,Words: bicycle and train,"bicycle, train",1,Level 3: Daily life,unit52.png,
-53,Words: plane and boat,"plane, boat",1,Level 3: Daily life,unit53.png,
-54,Words: truck and motorcycle,"truck, motorcycle",1,Level 3: Daily life,unit54.png,
-55,Words: school and hospital,"school, hospital",1,Level 3: Daily life,unit55.png,
-56,Words: store and bank,"store, bank",1,Level 3: Daily life,unit56.png,
-57,Words: park and restaurant,"park, restaurant",1,Level 3: Daily life,unit57.png,
-58,Words: airport and hotel,"airport, hotel",1,Level 3: Daily life,unit58.png,
-59,Words: sun and rain,"sun, rain",1,Level 3: Daily life,unit59.png,
-60,Words: snow and wind,"snow, wind",1,Level 3: Daily life,unit60.png,
-61,Words: cloud and tree,"cloud, tree",1,Level 3: Daily life,unit61.png,
-62,Words: flower and moon,"flower, moon",1,Level 3: Daily life,unit62.png,
-63,Words: phone and book,"phone, book",1,Level 3: Daily life,unit63.png,
-64,Words: pen and cup,"pen, cup",1,Level 3: Daily life,unit64.png,
-65,Words: bottle and spoon,"bottle, spoon",1,Level 3: Daily life,unit65.png,
-66,Words: bag and umbrella,"bag, umbrella",1,Level 3: Daily life,unit66.png,
-67,Words: computer and money,"computer, money",1,Level 3: Daily life,unit67.png,
-68,Words: eat and sleep,"eat, sleep",1,Level 3: Daily life,unit68.png,
-69,Words: sit and stand,"sit, stand",1,Level 3: Daily life,unit69.png,
-70,Words: walk and run,"walk, run",1,Level 3: Daily life,unit70.png,
-71,Words: read and write,"read, write",1,Level 3: Daily life,unit71.png,
-72,Words: wash and cook,"wash, cook",1,Level 3: Daily life,unit72.png,
+id,title,description,min_level,section,image,section_image,title_fa,description_fa
+1,Words: fruit and vegetable,"fruit, vegetable",1,Level 1: First words,unit1.png,,واژه‌ها: میوه و سبزی,میوه، سبزی
+2,Words: apple and banana,"apple, banana",1,Level 1: First words,unit2.png,,واژه‌ها: سیب و موز,سیب، موز
+3,Words: orange and grapes,"orange, grapes",1,Level 1: First words,unit3.png,,واژه‌ها: پرتقال و انگور,پرتقال، انگور
+4,Words: lemon and strawberry,"lemon, strawberry",1,Level 1: First words,unit4.png,,واژه‌ها: لیمو و توت‌فرنگی,لیمو، توت‌فرنگی
+5,Words: tomato and potato,"tomato, potato",1,Level 1: First words,unit5.png,,واژه‌ها: گوجه‌فرنگی و سیب‌زمینی,گوجه‌فرنگی، سیب‌زمینی
+6,Words: carrot and onion,"carrot, onion",1,Level 1: First words,unit6.png,,واژه‌ها: هویج و پیاز,هویج، پیاز
+7,Words: food and drink,"food, drink",1,Level 1: First words,unit7.png,,واژه‌ها: غذا و نوشیدنی,غذا، نوشیدنی
+8,Words: bread and milk,"bread, milk",1,Level 1: First words,unit8.png,,واژه‌ها: نان و شیر,نان، شیر
+9,Words: water and egg,"water, egg",1,Level 1: First words,unit9.png,,واژه‌ها: آب و تخم‌مرغ,آب، تخم‌مرغ
+10,Words: cheese and rice,"cheese, rice",1,Level 1: First words,unit10.png,,واژه‌ها: پنیر و برنج,پنیر، برنج
+11,Words: coffee and tea,"coffee, tea",1,Level 1: First words,unit11.png,,واژه‌ها: قهوه و چای,قهوه، چای
+12,Words: pizza and cake,"pizza, cake",1,Level 1: First words,unit12.png,,واژه‌ها: پیتزا و کیک,پیتزا، کیک
+13,Words: animal and clothes,"animal, clothes",1,Level 1: First words,unit13.png,,واژه‌ها: حیوان و پوشاک,حیوان، پوشاک
+14,Words: cat and dog,"cat, dog",1,Level 1: First words,unit14.png,,واژه‌ها: گربه و سگ,گربه، سگ
+15,Words: bird and fish,"bird, fish",1,Level 1: First words,unit15.png,,واژه‌ها: پرنده و ماهی,پرنده، ماهی
+16,Words: horse and cow,"horse, cow",1,Level 1: First words,unit16.png,,واژه‌ها: اسب و گاو,اسب، گاو
+17,Words: sheep and chicken,"sheep, chicken",1,Level 1: First words,unit17.png,,واژه‌ها: گوسفند و مرغ,گوسفند، مرغ
+18,Words: duck and rabbit,"duck, rabbit",1,Level 1: First words,unit18.png,,واژه‌ها: اردک و خرگوش,اردک، خرگوش
+19,Words: head and eye,"head, eye",1,Level 1: First words,unit19.png,,واژه‌ها: سر و چشم,سر، چشم
+20,Words: ear and nose,"ear, nose",1,Level 1: First words,unit20.png,,واژه‌ها: گوش و بینی,گوش، بینی
+21,Words: mouth and hand,"mouth, hand",1,Level 1: First words,unit21.png,,واژه‌ها: دهان و دست,دهان، دست
+22,Words: foot and arm,"foot, arm",1,Level 1: First words,unit22.png,,واژه‌ها: کف پا و بازو,کف پا، بازو
+23,Words: leg and hair,"leg, hair",1,Level 1: First words,unit23.png,,واژه‌ها: پا و مو,پا، مو
+24,Words: hello and goodbye,"hello, goodbye",1,Level 1: First words,unit24.png,,واژه‌ها: سلام و خداحافظ,سلام، خداحافظ
+25,Words: man and woman,"man, woman",1,Level 2: People and basics,unit25.png,,واژه‌ها: مرد و زن,مرد، زن
+26,Words: boy and girl,"boy, girl",1,Level 2: People and basics,unit26.png,,واژه‌ها: پسر و دختر,پسر، دختر
+27,Words: baby and mother,"baby, mother",1,Level 2: People and basics,unit27.png,,واژه‌ها: نوزاد و مادر,نوزاد، مادر
+28,Words: father and family,"father, family",1,Level 2: People and basics,unit28.png,,واژه‌ها: پدر و خانواده,پدر، خانواده
+29,Words: one and two,"one, two",1,Level 2: People and basics,unit29.png,,واژه‌ها: یک و دو,یک، دو
+30,Words: three and four,"three, four",1,Level 2: People and basics,unit30.png,,واژه‌ها: سه و چهار,سه، چهار
+31,Words: five and six,"five, six",1,Level 2: People and basics,unit31.png,,واژه‌ها: پنج و شش,پنج، شش
+32,Words: seven and eight,"seven, eight",1,Level 2: People and basics,unit32.png,,واژه‌ها: هفت و هشت,هفت، هشت
+33,Words: nine and ten,"nine, ten",1,Level 2: People and basics,unit33.png,,واژه‌ها: نه و ده,نه، ده
+34,Words: red and blue,"red, blue",1,Level 2: People and basics,unit34.png,,واژه‌ها: قرمز و آبی,قرمز، آبی
+35,Words: green and yellow,"green, yellow",1,Level 2: People and basics,unit35.png,,واژه‌ها: سبز و زرد,سبز، زرد
+36,Words: orange and black,"orange, black",1,Level 2: People and basics,unit36.png,,واژه‌ها: نارنجی و سیاه,نارنجی، سیاه
+37,Words: white and pink,"white, pink",1,Level 2: People and basics,unit37.png,,واژه‌ها: سفید و صورتی,سفید، صورتی
+38,Words: purple and brown,"purple, brown",1,Level 2: People and basics,unit38.png,,واژه‌ها: بنفش و قهوه‌ای,بنفش، قهوه‌ای
+39,Words: circle and square,"circle, square",1,Level 2: People and basics,unit39.png,,واژه‌ها: دایره و مربع,دایره، مربع
+40,Words: triangle and rectangle,"triangle, rectangle",1,Level 2: People and basics,unit40.png,,واژه‌ها: مثلث و مستطیل,مثلث، مستطیل
+41,Words: star and heart,"star, heart",1,Level 2: People and basics,unit41.png,,واژه‌ها: ستاره و قلب,ستاره، قلب
+42,Words: house and door,"house, door",1,Level 3: Daily life,unit42.png,,واژه‌ها: خانه و در,خانه، در
+43,Words: window and bed,"window, bed",1,Level 3: Daily life,unit43.png,,واژه‌ها: پنجره و تخت,پنجره، تخت
+44,Words: chair and table,"chair, table",1,Level 3: Daily life,unit44.png,,واژه‌ها: صندلی و میز,صندلی، میز
+45,Words: sofa and lamp,"sofa, lamp",1,Level 3: Daily life,unit45.png,,واژه‌ها: مبل و چراغ,مبل، چراغ
+46,Words: key and clock,"key, clock",1,Level 3: Daily life,unit46.png,,واژه‌ها: کلید و ساعت,کلید، ساعت
+47,Words: shirt and pants,"shirt, pants",1,Level 3: Daily life,unit47.png,,واژه‌ها: پیراهن و شلوار,پیراهن، شلوار
+48,Words: dress and shoes,"dress, shoes",1,Level 3: Daily life,unit48.png,,واژه‌ها: لباس زنانه و کفش,لباس زنانه، کفش
+49,Words: hat and coat,"hat, coat",1,Level 3: Daily life,unit49.png,,واژه‌ها: کلاه و پالتو,کلاه، پالتو
+50,Words: socks and scarf,"socks, scarf",1,Level 3: Daily life,unit50.png,,واژه‌ها: جوراب و شال‌گردن,جوراب، شال‌گردن
+51,Words: car and bus,"car, bus",1,Level 3: Daily life,unit51.png,,واژه‌ها: ماشین و اتوبوس,ماشین، اتوبوس
+52,Words: bicycle and train,"bicycle, train",1,Level 3: Daily life,unit52.png,,واژه‌ها: دوچرخه و قطار,دوچرخه، قطار
+53,Words: plane and boat,"plane, boat",1,Level 3: Daily life,unit53.png,,واژه‌ها: هواپیما و قایق,هواپیما، قایق
+54,Words: truck and motorcycle,"truck, motorcycle",1,Level 3: Daily life,unit54.png,,واژه‌ها: کامیون و موتورسیکلت,کامیون، موتورسیکلت
+55,Words: school and hospital,"school, hospital",1,Level 3: Daily life,unit55.png,,واژه‌ها: مدرسه و بیمارستان,مدرسه، بیمارستان
+56,Words: store and bank,"store, bank",1,Level 3: Daily life,unit56.png,,واژه‌ها: فروشگاه و بانک,فروشگاه، بانک
+57,Words: park and restaurant,"park, restaurant",1,Level 3: Daily life,unit57.png,,واژه‌ها: پارک و رستوران,پارک، رستوران
+58,Words: airport and hotel,"airport, hotel",1,Level 3: Daily life,unit58.png,,واژه‌ها: فرودگاه و هتل,فرودگاه، هتل
+59,Words: sun and rain,"sun, rain",1,Level 3: Daily life,unit59.png,,واژه‌ها: خورشید و باران,خورشید، باران
+60,Words: snow and wind,"snow, wind",1,Level 3: Daily life,unit60.png,,واژه‌ها: برف و باد,برف، باد
+61,Words: cloud and tree,"cloud, tree",1,Level 3: Daily life,unit61.png,,واژه‌ها: ابر و درخت,ابر، درخت
+62,Words: flower and moon,"flower, moon",1,Level 3: Daily life,unit62.png,,واژه‌ها: گل و ماه,گل، ماه
+63,Words: phone and book,"phone, book",1,Level 3: Daily life,unit63.png,,واژه‌ها: تلفن و کتاب,تلفن، کتاب
+64,Words: pen and cup,"pen, cup",1,Level 3: Daily life,unit64.png,,واژه‌ها: خودکار و فنجان,خودکار، فنجان
+65,Words: bottle and spoon,"bottle, spoon",1,Level 3: Daily life,unit65.png,,واژه‌ها: بطری و قاشق,بطری، قاشق
+66,Words: bag and umbrella,"bag, umbrella",1,Level 3: Daily life,unit66.png,,واژه‌ها: کیف و چتر,کیف، چتر
+67,Words: computer and money,"computer, money",1,Level 3: Daily life,unit67.png,,واژه‌ها: کامپیوتر و پول,کامپیوتر، پول
+68,Words: eat and sleep,"eat, sleep",1,Level 3: Daily life,unit68.png,,واژه‌ها: خوردن و خوابیدن,خوردن، خوابیدن
+69,Words: sit and stand,"sit, stand",1,Level 3: Daily life,unit69.png,,واژه‌ها: نشستن و ایستادن,نشستن، ایستادن
+70,Words: walk and run,"walk, run",1,Level 3: Daily life,unit70.png,,واژه‌ها: راه رفتن و دویدن,راه رفتن، دویدن
+71,Words: read and write,"read, write",1,Level 3: Daily life,unit71.png,,واژه‌ها: خواندن و نوشتن,خواندن، نوشتن
+72,Words: wash and cook,"wash, cook",1,Level 3: Daily life,unit72.png,,واژه‌ها: شستن و آشپزی کردن,شستن، آشپزی کردن
