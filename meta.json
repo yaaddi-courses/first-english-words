@@ -11,7 +11,7 @@
   "image": "cover.png",
   "file": "first-english-words.yaaddi",
   "yaaddiFile": "first-english-words.yaaddi",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "minAppVersion": "1.3.0",
   "language": "en",
   "tags": [
@@ -30,6 +30,11 @@
       "version": "0.2.1",
       "date": "2026-12-25",
       "notes": "Updated unit metadata and word pictures."
+    },
+    {
+      "version": "0.2.2",
+      "date": "2026-12-27",
+      "notes": "Better deck pictures that show both words, and sharper card pictures."
     }
   ]
 }

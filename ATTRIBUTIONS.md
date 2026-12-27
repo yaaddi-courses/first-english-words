@@ -8,3 +8,7 @@ No third-party images or recordings are used.
 - **Tick and cross pictures:** made for this course.
 - **Signs (BANK, SCHOOL, HOTEL):** drawn by code on top of the generated pictures.
 - **Voice recordings:** generated locally with Kokoro TTS, voice `af_heart`.
+
+## Pictures replaced 2026-12-27
+
+- unit30.png, unit31.png, unit32.png, unit68.png, unit69.png, unit70.png, unit71.png, unit72.png: generated with Google Gemini (web), 2026-12-27.
