@@ -71,3 +71,39 @@ id,title,description,min_level,section,image,section_image,title_fa,description_
 70,Words: walk and run,"walk, run",1,Level 3: Daily life,unit70.png,,واژه‌ها: راه رفتن و دویدن,راه رفتن، دویدن
 71,Words: read and write,"read, write",1,Level 3: Daily life,unit71.png,,واژه‌ها: خواندن و نوشتن,خواندن، نوشتن
 72,Words: wash and cook,"wash, cook",1,Level 3: Daily life,unit72.png,,واژه‌ها: شستن و آشپزی کردن,شستن، آشپزی کردن
+73,Words: police and medicine,"police, medicine",1,Level 4: Needs and feelings,unit73.png,,واژه‌ها: پلیس و دارو,پلیس، دارو
+74,Words: fire and ambulance,"fire, ambulance",1,Level 4: Needs and feelings,unit74.png,,واژه‌ها: آتش و آمبولانس,آتش، آمبولانس
+75,Words: doctor and toilet,"doctor, toilet",1,Level 4: Needs and feelings,unit75.png,,واژه‌ها: دکتر و توالت,دکتر، توالت
+76,Words: sick and pharmacy,"sick, pharmacy",1,Level 4: Needs and feelings,unit76.png,,واژه‌ها: بیمار و داروخانه,بیمار، داروخانه
+77,Words: hot and cold,"hot, cold",1,Level 4: Needs and feelings,unit77.png,,واژه‌ها: داغ و سرد,داغ، سرد
+78,Words: stop and swim,"stop, swim",1,Level 4: Needs and feelings,unit78.png,,واژه‌ها: ایست و شنا کردن,ایست، شنا کردن
+79,Words: happy and sad,"happy, sad",1,Level 4: Needs and feelings,unit79.png,,واژه‌ها: خوشحال و غمگین,خوشحال، غمگین
+80,Words: watermelon and melon,"watermelon, melon",1,Level 5: More words,unit80.png,,واژه‌ها: هندوانه و خربزه,هندوانه، خربزه
+81,Words: pineapple and peach,"pineapple, peach",1,Level 5: More words,unit81.png,,واژه‌ها: آناناس و هلو,آناناس، هلو
+82,Words: apricot and pear,"apricot, pear",1,Level 5: More words,unit82.png,,واژه‌ها: زردآلو و گلابی,زردآلو، گلابی
+83,Words: cherry and cucumber,"cherry, cucumber",1,Level 5: More words,unit83.png,,واژه‌ها: گیلاس و خیار,گیلاس، خیار
+84,Word: garlic,garlic,1,Level 5: More words,unit84.png,,واژه: سیر,سیر
+85,Words: meat and soup,"meat, soup",1,Level 5: More words,unit85.png,,واژه‌ها: گوشت و سوپ,گوشت، سوپ
+86,Words: salt and pepper,"salt, pepper",1,Level 5: More words,unit86.png,,واژه‌ها: نمک و فلفل,نمک، فلفل
+87,Words: saffron and sugar,"saffron, sugar",1,Level 5: More words,unit87.png,,واژه‌ها: زعفران و شکر,زعفران، شکر
+88,Words: juice and ice cream,"juice, ice cream",1,Level 5: More words,unit88.png,,واژه‌ها: آب‌میوه و بستنی,آب‌میوه، بستنی
+89,Words: lion and tiger,"lion, tiger",1,Level 5: More words,unit89.png,,واژه‌ها: شیر و ببر,شیر، ببر
+90,Words: elephant and monkey,"elephant, monkey",1,Level 5: More words,unit90.png,,واژه‌ها: فیل و میمون,فیل، میمون
+91,Words: pig and donkey,"pig, donkey",1,Level 5: More words,unit91.png,,واژه‌ها: خوک و الاغ,خوک، الاغ
+92,Words: goat and fox,"goat, fox",1,Level 5: More words,unit92.png,,واژه‌ها: بز و روباه,بز، روباه
+93,Word: sparrow,sparrow,1,Level 5: More words,unit93.png,,واژه: گنجشک,گنجشک
+94,Words: face and tooth,"face, tooth",1,Level 5: More words,unit94.png,,واژه‌ها: صورت و دندان,صورت، دندان
+95,Words: tongue and finger,"tongue, finger",1,Level 5: More words,unit95.png,,واژه‌ها: زبان و انگشت,زبان، انگشت
+96,Word: knee,knee,1,Level 5: More words,unit96.png,,واژه: زانو,زانو
+97,Words: kitchen and bathroom,"kitchen, bathroom",1,Level 5: More words,unit97.png,,واژه‌ها: آشپزخانه و حمام,آشپزخانه، حمام
+98,Words: fridge and mirror,"fridge, mirror",1,Level 5: More words,unit98.png,,واژه‌ها: یخچال و آینه,یخچال، آینه
+99,Words: knife and fork,"knife, fork",1,Level 5: More words,unit99.png,,واژه‌ها: چاقو و چنگال,چاقو، چنگال
+100,Words: plate and scissors,"plate, scissors",1,Level 5: More words,unit100.png,,واژه‌ها: بشقاب و قیچی,بشقاب، قیچی
+101,Words: open and closed,"open, closed",1,Level 6: Opposites,unit101.png,,واژه‌ها: باز و بسته,باز، بسته
+102,Words: clean and dirty,"clean, dirty",1,Level 6: Opposites,unit102.png,,واژه‌ها: تمیز و کثیف,تمیز، کثیف
+103,Words: full and empty,"full, empty",1,Level 6: Opposites,unit103.png,,واژه‌ها: پر و خالی,پر، خالی
+104,Words: old and new,"old, new",1,Level 6: Opposites,unit104.png,,واژه‌ها: کهنه و نو,کهنه، نو
+105,Words: fast and slow,"fast, slow",1,Level 6: Opposites,unit105.png,,واژه‌ها: تند و کند,تند، کند
+106,Words: big and small,"big, small",1,Level 6: Opposites,unit106.png,,واژه‌ها: بزرگ و کوچک,بزرگ، کوچک
+107,Words: long and short,"long, short",1,Level 6: Opposites,unit107.png,,واژه‌ها: بلند و کوتاه,بلند، کوتاه
+108,Words: up and down,"up, down",1,Level 6: Opposites,unit108.png,,واژه‌ها: بالا و پایین,بالا، پایین
