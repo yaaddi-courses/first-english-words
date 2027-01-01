@@ -11,7 +11,7 @@
   "image": "cover.png",
   "file": "first-english-words.yaaddi",
   "yaaddiFile": "first-english-words.yaaddi",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "minAppVersion": "1.3.0",
   "language": "en",
   "tags": [
@@ -40,6 +40,11 @@
       "version": "1.0.0",
       "date": "2026-12-27",
       "notes": "69 new words in 36 new lessons (needs and feelings, more words, opposites), plus picture fixes for head, cheese, cup, circle, square and two stars."
+    },
+    {
+      "version": "2.0.0",
+      "date": "2027-01-01",
+      "notes": "61 new words in 31 new lessons: animals, fruit and vegetables, food, home, clothes, outdoors and everyday things."
     }
   ]
 }
